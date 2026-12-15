@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Common.Calendar.csproj" />
+  <Project Path="Common.Calendar.Hosting/Common.Calendar.Hosting.csproj" />
+  <Project Path="Common.Calendar.UnitTests/Common.Calendar.UnitTests.csproj" />
+</Solution>
